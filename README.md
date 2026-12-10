@@ -144,4 +144,4 @@ Due to benign numerical uncertainty, prompt selection results, reference interva
 
 Quick reproduction retains only prompts that satisfy the token ID stability requirement during calibration in the current environment. Detection performance is evaluated on this retained prompt set. Separate output directories should be used for different experiments to avoid overwriting existing results.
 
-The bundled candidate prompts were checked against the pinned MMLU test split. The historical mapping from paper IDs to prompt text remains unverified. [MMLU source](https://huggingface.co/datasets/cais/mmlu/tree/c30699e8356da336a370243923dbaf21066bb9fe) · [MMLU license](data/LICENSE-MMLU)
+The candidate prompts provided in this repository are derived from the [MMLU dataset](https://huggingface.co/datasets/cais/mmlu/tree/c30699e8356da336a370243923dbaf21066bb9fe), which is distributed under the MIT License. See [data/LICENSE-MMLU](data/LICENSE-MMLU) for details.
