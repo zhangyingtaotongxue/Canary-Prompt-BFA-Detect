@@ -1,0 +1,10 @@
+{"iter": 1, "layer": 6, "module": "mlp.down_proj", "row": 3758, "col": 5723, "bit": 10}
+{"iter": 2, "layer": 6, "module": "mlp.down_proj", "row": 1241, "col": 5723, "bit": 10}
+{"iter": 3, "layer": 6, "module": "mlp.down_proj", "row": 3238, "col": 5723, "bit": 10}
+{"iter": 4, "layer": 35, "module": "mlp.down_proj", "row": 4087, "col": 9510, "bit": 10}
+{"iter": 5, "layer": 35, "module": "mlp.gate_proj", "row": 10146, "col": 3780, "bit": 9}
+{"iter": 6, "layer": 6, "module": "mlp.down_proj", "row": 3000, "col": 8518, "bit": 10}
+{"iter": 7, "layer": 35, "module": "mlp.up_proj", "row": 3093, "col": 2421, "bit": 9}
+{"iter": 8, "layer": 6, "module": "mlp.down_proj", "row": 3689, "col": 5723, "bit": 10}
+{"iter": 9, "layer": 35, "module": "mlp.up_proj", "row": 10146, "col": 4081, "bit": 9}
+{"iter": 10, "layer": 6, "module": "mlp.down_proj", "row": 3829, "col": 8518, "bit": 10}
